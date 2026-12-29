@@ -1,0 +1,16 @@
+# Dữ liệu riêng của máy (token, database, log, file nhận được)
+du-lieu/
+
+# Cấu hình và hook sinh riêng cho từng máy
+cau-hinh.toml
+.claude/settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db

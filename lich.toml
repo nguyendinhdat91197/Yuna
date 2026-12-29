@@ -1,0 +1,42 @@
+# Việc Haru tự làm theo giờ. Đến giờ là mở một session riêng.
+# gio: HH:MM. ngay: bỏ trống = mỗi ngày, hoặc ['T2','T3','T4','T5','T6','T7','CN'].
+# tre-toi-da-phut: máy ngủ lỡ giờ thì vẫn chạy bù nếu chưa trễ quá mức này.
+# gui-ket-qua = false: chạy im, chỉ nhắn khi bị lỗi.
+# bat = false để tắt.
+
+[[viec]]
+ten = 'soat-ngay'
+gio = '22:30'
+tre-toi-da-phut = 600
+de-bai = 'viec-dinh-ky/soat-ngay.md'
+
+# Không cần Claude: lưu hội thoại, đếm giờ nhắn tin, sao lưu bộ nhớ. Chạy trước ca dọn dẹp.
+[[viec]]
+ten = 'don-nen'
+gio = '02:00'
+tre-toi-da-phut = 720
+lenh = 'don-nen'
+
+[[viec]]
+ten = 'don-bo-nho'
+gio = '02:30'
+ngay = ['T4', 'CN']
+tre-toi-da-phut = 720
+de-bai = 'viec-dinh-ky/don-bo-nho.md'
+gui-ket-qua = false
+
+# Hai việc dưới cần Gmail và Lịch. Nối xong (xem README) thì đổi thành bat = true.
+[[viec]]
+ten = 'ban-tin-sang'
+gio = '06:15'
+tre-toi-da-phut = 240
+de-bai = 'viec-dinh-ky/ban-tin-sang.md'
+bat = false
+
+[[viec]]
+ten = 'theo-doi-viec'
+gio = '14:00'
+ngay = ['T2', 'T3', 'T4', 'T5', 'T6']
+tre-toi-da-phut = 180
+de-bai = 'viec-dinh-ky/theo-doi-viec.md'
+bat = false

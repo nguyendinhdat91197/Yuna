@@ -1,0 +1,40 @@
+# Bản mẫu. Lệnh `haru cai-dat` chép file này thành cau-hinh.toml, bạn sửa ở cau-hinh.toml.
+# Sửa xong thì chạy `haru khoi-dong-lai` để nhận.
+
+[duong-dan]
+# Kho bộ nhớ (file .md). Muốn đồng bộ nhiều máy thì trỏ vào OneDrive cá nhân, ví dụ '~\OneDrive\Haru'.
+# Kho này chứa chuyện riêng của bạn: đừng để trong thư mục chung hay OneDrive của công ty, trường học.
+nao = '~\Haru-kho-nho'
+# Để trống thì Haru tự tìm claude.exe.
+claude = ''
+
+[phien]
+# auto: Claude tự làm, có bộ phân loại soát từng thao tác; cái gì cần hỏi thì hỏi qua Telegram.
+# Không dùng bypassPermissions: chế độ đó bỏ hết lớp soát này.
+che-do = 'auto'
+# Để trống là dùng model mặc định của tài khoản.
+model = ''
+# Số việc ngầm chạy cùng lúc, chưa kể lượt chat chính. Máy 8 GB RAM thì nên để 2.
+song-song = 2
+# Cho session của Haru dùng các kết nối (MCP) của tài khoản Claude.
+# Tắt thì mỗi session nhẹ hơn, và Haru chỉ dùng kết nối tự dựng trên máy này.
+mcp = false
+# Quá ngưỡng này thì Haru ghi bàn giao rồi mở session mới (thay cho compact).
+nguong-token = 120000
+# Thời gian tối đa (phút) cho một lượt chat và cho một việc chạy ngầm.
+phut-toi-da-chat = 30
+phut-toi-da-viec = 120
+
+[an-toan]
+# Chờ bạn bấm duyệt tối đa bao lâu (phút). Hết giờ coi như không duyệt.
+cho-duyet-phut = 15
+# Email được gửi thẳng không cần hỏi. Để trống = mail nào cũng hỏi trước.
+# Ví dụ: ['ban@example.com', '@example.com']
+mail-gui-thang = []
+
+[nhip]
+# Trong khoảng này Haru không chủ động nhắn (tin trả lời bạn thì vẫn gửi).
+im-tu = '23:00'
+im-den = '06:30'
+# Giữ máy không tự ngủ khi đang cắm điện và Haru đang chạy.
+giu-may-thuc = true

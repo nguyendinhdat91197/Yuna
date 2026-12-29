@@ -1,0 +1,11 @@
+# Luật Haru tự viết thêm khi một lỗi đã có bài học mà vẫn lặp lại.
+# File này chỉ siết thêm được, không nới được: luật an toàn gốc nằm trong code.
+#
+# [[luat]]
+# ten = 'khong-ghi-de-bao-cao-goc'
+# ngay = '2026-01-31'
+# vi-sao = 'Đã hai lần ghi đè file gốc chủ gửi.'
+# cong-cu = ['Write', 'Edit']       # để trống = mọi công cụ
+# mau = 'du-lieu\\nhan\\'            # regex, dò trong lệnh hoặc đường dẫn + nội dung file
+# kieu = 'chan'                      # chan | hoi | nhac
+# loi-nhan = 'File chủ gửi là bản gốc. Chép ra chỗ khác rồi mới sửa.'
